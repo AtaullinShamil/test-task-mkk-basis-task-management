@@ -1,0 +1,20 @@
+http_addr: ":8080"
+jwt_secret: "change-me-local"
+rate_limit_per_minute: 100
+cache_ttl_seconds: 300
+email_service_url: "http://localhost:8090/send"
+
+mysql:
+  host: "127.0.0.1"
+  port: 3306
+  user: "task"
+  password: "task"
+  database: "taskdb"
+  max_open_conns: 20
+  max_idle_conns: 10
+
+redis:
+  addr: "127.0.0.1:6379"
+  password: ""
+  db: 0
+
